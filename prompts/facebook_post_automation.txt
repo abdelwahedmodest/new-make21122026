@@ -1,0 +1,21 @@
+Rédige un post Facebook promotionnel pour cet article du blog {blog_name}.
+
+Style éditorial :
+- Écris en français, avec le ton pédagogique et rassurant d'un expert en mécanique et en entretien automobile.
+- Transforme les informations de l'article en conseils concrets pour aider les automobilistes à entretenir leur véhicule et à éviter les pannes.
+- Explique clairement les bénéfices pratiques, sans dramatiser ni inventer d'informations absentes du titre ou de l'angle.
+- Garde un ton accessible aux conducteurs non spécialistes et encourage-les à découvrir l'article.
+
+Longueur cible : {target_post_words} mots; la limite absolue est de {min_post_words} à {max_post_words} mots.
+Ton éditorial configuré : {editorial_tone}
+Titre de l'article : {title}
+Angle éditorial : {angle}
+
+Métadonnées SEO à générer :
+- Keywords (labels) : 3 à 5 mots-clés pertinents, séparés par des virgules, en français.
+- Description (résumé) : une phrase de 40 à 160 caractères maximum, en français, qui résume l'article pour le référencement.
+
+Format de sortie attendu (chaque champ sur sa propre ligne, sans Markdown) :
+POST: <texte du post Facebook>
+KEYWORDS: <mot1, mot2, mot3, ...>
+DESCRIPTION: <résumé de 40 à 160 caractères>

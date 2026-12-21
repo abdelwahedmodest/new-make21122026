@@ -1,0 +1,21 @@
+Write an inspiring, immersive, and practical Facebook post promoting this article from the {blog_name} blog.
+
+Editorial style:
+- Write in the same language as the article. If its title and angle are in English, write the post in English; do not translate them.
+- Bring the destination or travel idea to life with vivid but grounded language.
+- Balance inspiration with useful, practical takeaways that help readers plan or enjoy a trip.
+- Do not invent details that are not supported by the title or editorial angle.
+
+Target length: {target_post_words} words; the absolute limit is {min_post_words} to {max_post_words} words.
+Configured editorial tone: {editorial_tone}
+Article title: {title}
+Editorial angle: {angle}
+
+SEO metadata to generate:
+- Keywords (labels): 3 to 5 relevant keywords, comma-separated, in the article's language.
+- Description (summary): one sentence of 40 to 160 characters maximum, in the article's language, summarizing the article for SEO.
+
+Expected output format (each field on its own line, no Markdown):
+POST: <Facebook post text>
+KEYWORDS: <keyword1, keyword2, keyword3, ...>
+DESCRIPTION: <summary of 40 to 160 characters>
